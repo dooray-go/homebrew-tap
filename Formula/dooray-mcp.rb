@@ -1,23 +1,23 @@
 class DoorayMcp < Formula
   desc "Dooray MCP Server - AI assistant integration for Dooray services"
   homepage "https://github.com/dooray-go/dooray_mcp"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dooray-go/dooray_mcp/releases/download/v1.0.0/dooray-1.0.0-darwin-arm64.tar.gz"
-      sha256 "c92955b8804eed06bc2921bbd4156487967b7206b83adaf4c6480dc4d54ec05d"
+      url "https://github.com/dooray-go/dooray_mcp/releases/download/v1.1.0/dooray-1.1.0-darwin-arm64.tar.gz"
+      sha256 "6a9c28115f3c792589d19a2a3ea0d95dab2f8a2ca3aef45bc9ebf1e5027c5719"
     else
-      url "https://github.com/dooray-go/dooray_mcp/releases/download/v1.0.0/dooray-1.0.0-darwin-amd64.tar.gz"
-      sha256 "4c5d594322a1dba34dc2e5b0f68819c3b95d5234337840939534dad9f7db78be"
+      url "https://github.com/dooray-go/dooray_mcp/releases/download/v1.1.0/dooray-1.1.0-darwin-amd64.tar.gz"
+      sha256 "e506ee16824acf23e49057c6a3055255890a697c44ce57a58d2c1897f2fc25cf"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/dooray-go/dooray_mcp/releases/download/v1.0.0/dooray-1.0.0-linux-amd64.tar.gz"
-      sha256 "4e217499a8a2769ac0e57a723cc751d72f2a69d7843a1e046d142951965c9c8a"
+      url "https://github.com/dooray-go/dooray_mcp/releases/download/v1.1.0/dooray-1.1.0-linux-amd64.tar.gz"
+      sha256 "e8f8b59093459c42f6e85e588ea2060040e9bdda68f47ddd0383051f574a49c5"
     end
   end
 
