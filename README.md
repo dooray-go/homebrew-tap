@@ -2,6 +2,12 @@
 
 ## Changelog
 
+### 2026-09-16 — feature/update-dooray-mcp-1.5.0-beta.2
+
+- `dooray-mcp` formula를 [v1.5.0-beta.2](https://github.com/dooray-go/dooray-mcp/releases/tag/v1.5.0-beta.2) 프리릴리스로 올렸습니다.
+- darwin-arm64 / darwin-amd64 / linux-amd64 아카이브 URL과 sha256을 릴리스 자산에 맞췄습니다.
+- Formula 설명과 설치 테스트를 현재 Homebrew 스타일 규칙에 맞췄습니다.
+
 ### 2026-09-16 — feature/update-dooray-mcp-1.5.0-beta.1
 
 - `dooray-mcp` formula를 [v1.5.0-beta.1](https://github.com/dooray-go/dooray-mcp/releases/tag/v1.5.0-beta.1) 프리릴리스로 올렸습니다.

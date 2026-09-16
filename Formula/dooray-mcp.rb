@@ -1,23 +1,23 @@
 class DoorayMcp < Formula
-  desc "Dooray MCP Server - AI assistant integration for Dooray services"
+  desc "MCP server for AI assistant integration with Dooray services"
   homepage "https://github.com/dooray-go/dooray-mcp"
-  version "1.5.0-beta.1"
+  version "1.5.0-beta.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.5.0-beta.1/dooray-1.5.0-beta.1-darwin-arm64.tar.gz"
-      sha256 "c4c60df8fc0a3664bb19baf83d62f96d6880b99b7b6fcd68a3742df9c72f620b"
+      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.5.0-beta.2/dooray-1.5.0-beta.2-darwin-arm64.tar.gz"
+      sha256 "761c4e79be61b8a82aaea6898683d05266e94f7fddab1d42ea3151e9304e5f07"
     else
-      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.5.0-beta.1/dooray-1.5.0-beta.1-darwin-amd64.tar.gz"
-      sha256 "7c0bff76dee2b9743d02a1a2a80cbda5095fb7455e0e7bb9d9068fe2e8aed4f8"
+      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.5.0-beta.2/dooray-1.5.0-beta.2-darwin-amd64.tar.gz"
+      sha256 "d3fcf4791665fec514629ddb78e0cfbdec489260d3bdbe3f760b066442b90694"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.5.0-beta.1/dooray-1.5.0-beta.1-linux-amd64.tar.gz"
-      sha256 "47373a13495ba7f8f3d3c20bb469dc3f7d7947e13ddf4205063023640fe91f46"
+      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.5.0-beta.2/dooray-1.5.0-beta.2-linux-amd64.tar.gz"
+      sha256 "f749b456d658bc1506b9e453956a65045dcd384d913a5e11c8a5a43e41161119"
     end
   end
 
@@ -57,6 +57,6 @@ class DoorayMcp < Formula
   end
 
   test do
-    assert_predicate bin/"dooray-mcp", :exist?
+    assert_path_exists bin/"dooray-mcp"
   end
 end
