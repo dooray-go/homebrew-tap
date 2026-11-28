@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-28 — feature/add-gitignore-update-dooray-mcp-1.6.0
+
+- `dooray-mcp` formula를 [v1.6.0](https://github.com/dooray-go/dooray-mcp/releases/tag/v1.6.0)으로 올렸습니다.
+- darwin-arm64 / darwin-amd64 / linux-amd64 아카이브 URL과 sha256을 릴리스 자산에 맞췄습니다.
+- `.gitignore`를 추가해 IDE 설정(`.idea/` 등), `.DS_Store`, 로컬 도구 상태(`.omc/`)를 추적에서 제외했습니다.
+
 ## 2026-11-28 — feature/extract-changelog
 
 - README에 있던 변경 이력을 `CHANGELOG.md`로 분리했습니다.
