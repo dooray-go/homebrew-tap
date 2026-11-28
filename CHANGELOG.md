@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-28 — feature/update-dooray-mcp-1.6.1
+
+- `dooray-mcp` formula를 [v1.6.1](https://github.com/dooray-go/dooray-mcp/releases/tag/v1.6.1)로 올렸습니다.
+- darwin-arm64 / darwin-amd64 / linux-amd64 아카이브 URL과 sha256을 릴리스 자산에 맞췄습니다.
+
 ## 2026-11-28 — feature/add-gitignore-update-dooray-mcp-1.6.0
 
 - `dooray-mcp` formula를 [v1.6.0](https://github.com/dooray-go/dooray-mcp/releases/tag/v1.6.0)으로 올렸습니다.
