@@ -5,18 +5,18 @@ class DoorayMcp < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.6.1/dooray-1.6.1-darwin-arm64.tar.gz"
-      sha256 "a28d9828e5d2ff2cba723030f9094cb69d4659ec064a08ea82befcce176caa43"
+      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.6.2/dooray-1.6.2-darwin-arm64.tar.gz"
+      sha256 "20b851dd136ee4d720aec98791f93a3899dd5fe7da184167ac15843fa194cd63"
     else
-      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.6.1/dooray-1.6.1-darwin-amd64.tar.gz"
-      sha256 "bf471f8b1f1ddb00c8c00f3268f383064b63b8474adc3b72cab9695c04a124e5"
+      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.6.2/dooray-1.6.2-darwin-amd64.tar.gz"
+      sha256 "62bba4fccf7507ad1db5d40e7a78091e61917c09b14def4403532369d3d9259d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.6.1/dooray-1.6.1-linux-amd64.tar.gz"
-      sha256 "34a6afe9356c15f43c07d17f1619a745fe232fbd2e2048d529f028fc43357194"
+      url "https://github.com/dooray-go/dooray-mcp/releases/download/v1.6.2/dooray-1.6.2-linux-amd64.tar.gz"
+      sha256 "b977a4aed9497e8c74b02a9f165c2cdc4a6f3d506b3006e214d1512860c1b05b"
     end
   end
 
